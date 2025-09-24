@@ -1,0 +1,2 @@
+# bmpcomp
+ BMP library
